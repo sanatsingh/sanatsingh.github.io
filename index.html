@@ -15,7 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/site.css?v=2" />
     <link rel="icon" type="image/png" href="images/prof4.png" />
   </head>
   <body>
@@ -251,28 +251,45 @@
         </div>
 
         <div class="project-grid">
-          <article class="card project-card">
-            <div class="card-kicker">Coming soon to iPhone, Android and Mac</div>
-            <h3>Coffrack</h3>
-            <p>
-              A calm companion for people who brew coffee at home. It teaches
-              the craft through visual guides, times pour-over brews stage by
-              stage, and tracks every bag, grinder setting and cup, with
-              freshness windows and a directory of Indian specialty roasters
-              with live price and stock.
-            </p>
-            <p class="muted">
-              Built local-first in Flutter on a Drift (SQLite) database, with
-              opt-in multi-device sync through Supabase and a coffee assistant
-              grounded in the user's own brews.
-              <a href="https://coffrack.in">coffrack.in</a>
-            </p>
-            <div class="tag-row">
-              <span>Flutter</span>
-              <span>Local-first</span>
-              <span>Supabase sync</span>
-              <span>Product design</span>
+          <article class="card project-card project-featured">
+            <div class="project-copy">
+              <div class="card-kicker">Coming soon to iPhone, Android and Mac</div>
+              <h3>Coffrack</h3>
+              <p>
+                A calm companion for people who brew coffee at home. It teaches
+                the craft through visual guides, times pour-over brews stage by
+                stage and cold brew by the hour, and tracks every bag, grinder setting and cup, with
+                freshness windows and a directory of Indian specialty roasters
+                with live price and stock.
+              </p>
+              <p class="muted">
+                Built local-first in Flutter on a Drift (SQLite) database, with
+                opt-in multi-device sync through Supabase and a tool-using coffee
+                assistant grounded in the user's own brews, running on a local
+                model or a hosted one.
+              </p>
+              <p><a href="https://coffrack.in">Visit coffrack.in</a></p>
+              <div class="tag-row">
+                <span>Flutter</span>
+                <span>Local-first</span>
+                <span>Supabase sync</span>
+                <span>Product design</span>
+              </div>
             </div>
+            <figure class="project-shot">
+              <a href="https://coffrack.in">
+                <img
+                  src="images/coffrack-mac-iphone.webp"
+                  width="1600"
+                  height="1016"
+                  loading="lazy"
+                  alt="Coffrack on a Mac, showing today's suggestion, open bags and recent brews, and on an iPhone, timing a cold brew."
+                />
+              </a>
+              <figcaption>
+                Sample data. <a href="https://coffrack.in/#tour">Photo credits</a>
+              </figcaption>
+            </figure>
           </article>
           <article class="card project-card">
             <div class="card-kicker">In development</div>
