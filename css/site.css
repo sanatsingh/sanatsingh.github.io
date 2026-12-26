@@ -404,7 +404,30 @@ h3 {
 }
 
 .project-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: 1fr;
+}
+
+.project-featured {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.project-shot {
+  margin: 0;
+}
+
+.project-shot figcaption {
+  color: var(--subtle);
+  font-size: 0.78rem;
+  text-align: right;
+}
+
+.project-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .recognition-grid {
@@ -637,6 +660,7 @@ h3 {
 
   .work-grid,
   .project-grid,
+  .project-featured,
   .recognition-grid {
     grid-template-columns: 1fr;
   }
